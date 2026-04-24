@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "821375389456",
+    "project_id": "itog-3c0e7",
+    "storage_bucket": "itog-3c0e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821375389456:android:de768e61770a92b83f9f95",
+        "android_client_info": {
+          "package_name": "com.example.prakt_4_4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhwZ4VfAx8FnKMaR6bEN4vn8EwYl40vfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
